@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: dagster-cloud
-  version: "1.13.33"
+  version: "1.13.34"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 1c784c36f3b1dfb1a906eb56e0ba2bdd88a8204a3e9d276d118b963b37eeda3c
+  sha256: af976b28549bc388512d4861cc5767d4fffdd687c5c9ac88eca9bb7328804a51
 
 build:
   number: 0
